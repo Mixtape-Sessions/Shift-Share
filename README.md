@@ -1,4 +1,4 @@
-![Mixtape Sessions Banner](https://raw.githubusercontent.com/Mixtape-Sessions/Shift-Share/main/img/banner.png)
+
 
 
 ## About
